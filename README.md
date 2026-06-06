@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     direction BT
     class Database {
@@ -61,4 +62,4 @@ classDiagram
     MobilListrik --> Kendaraan : Inheritance
     MotorBesar --> Kendaraan : Inheritance
     ManajemenShowroom --> Database : Uses
-    ManajemenShowroom --> Kendaraan : Polymorphic Collection   git push origin main
+    ManajemenShowroom --> Kendaraan : Polymorphic Collection
